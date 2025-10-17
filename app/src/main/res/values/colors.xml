@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (60%) - Green Theme -->
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_light">#81C784</color>
+    <color name="primary_green_dark">#2E7D32</color>
+
+    <!-- Secondary Colors (30%) - Neutral Background -->
+    <color name="secondary_background">#F5F5F5</color>
+    <color name="secondary_white">#FFFFFF</color>
+    <color name="secondary_gray_light">#E0E0E0</color>
+    <color name="secondary_gray">#9E9E9E</color>
+
+    <!-- Accent Colors (10%) - Action Colors -->
+    <color name="accent_blue">#2196F3</color>
+    <color name="accent_red">#F44336</color>
+    <color name="accent_dark_text">#212121</color>
+
+    <!-- Additional Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="map_overlay">#80FFFFFF</color>
+
+    <!-- Add to colors.xml -->
+    <color name="bottom_nav_color">#757575</color>
+    <color name="bottom_nav_selected">#4CAF50</color>
+</resources>
